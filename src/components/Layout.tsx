@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { Outlet, Link, useLocation } from 'react-router';
 import { Home, ShoppingCart, BookOpen, Menu, Cancel, Human, Login, Globe, Trophy } from 'pixelarticons/react';
+import { MusicPlayer } from './MusicPlayer';
 import { LoginModal } from './LoginModal';
 import { isYouPath } from './YouTabs';
 import { useAuth } from '../contexts/AuthContext';
@@ -279,6 +280,7 @@ export function Layout() {
         </div>
       </footer>
 
+      <MusicPlayer />
     </div>
   );
 }
