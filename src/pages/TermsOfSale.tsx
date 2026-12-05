@@ -67,7 +67,7 @@ export function TermsOfSale() {
               digital item: it lives in your Galavant account and you open it in the Galavant app.
             </li>
             <li>
-              Its contents are fixed and printed on the pack: one Common bike of the pack's type, three
+              Its contents are fixed and printed on the pack: one Steel bike of the pack's type, three
               level-1 parts and one level-1 toolbox. The bike's type decides the pace it rewards, and each
               pack shows its speed band. The bike's attributes, its socket types and what the toolbox holds
               are rolled in the game when you open the pack.
