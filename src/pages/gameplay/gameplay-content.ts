@@ -1340,6 +1340,21 @@ export const gameplaySections: GameplaySection[] = [
         ],
       },
       {
+        slug: 'garage',
+        title: 'The Garage & Your Player Level',
+        content: [
+          { type: 'paragraph', text: 'The garage is a pixel workshop that can replace Home as your start screen. Genesis holders try it first: switch on NEW GARAGE in the Genesis Lounge. Everyone else: coming soon.' },
+          { type: 'list', items: [
+            'Every object leads somewhere: the window starts a ride, the shelf, the press and the bike board open your Collection, the calendar shows your daily missions, and the other objects lead to the shop, your wallet, the rankings, your crew, your player page, the forge, minting and your toolboxes. The first time you open the garage, a name plate shows what each object is.',
+            'Swipe the bike stand to pick a bike; RIDE starts it.',
+            'Switch the garage off in the Lounge at any time to get the classic Home back.',
+          ]},
+          { type: 'heading', text: 'Player Level' },
+          { type: 'paragraph', text: 'Your player level grows with the distance you have ridden in total, from level 1 to 21. Each new level makes something in your garage finer or adds a new object, and the garage shows you what changed. The first levels come quickly; the last ones take years of riding.' },
+          { type: 'tip', text: 'The player level is cosmetic: it never changes what you earn, your odds or any price.' },
+        ],
+      },
+      {
         slug: 'crews',
         title: 'Crews',
         content: [
