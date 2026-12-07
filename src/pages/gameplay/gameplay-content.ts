@@ -561,7 +561,7 @@ export const gameplaySections: GameplaySection[] = [
             'You can spend WATTS to boost the success chance before attempting.',
           ]},
           { type: 'tip', text: 'Boosting the success rate costs WATTS but can save you from losing three valuable parts. Consider boosting for higher level upgrades where the stakes are higher.' },
-          { type: 'heading', text: 'Forge Guard (Genesis beta)' },
+          { type: 'heading', text: 'Forge Guard' },
           { type: 'paragraph', text: 'Riding a bike with high Durability slowly builds a forge guard; the more Durability the bike has, the faster it fills. If a forge fails while you hold a guard, the guard is used up and one of your three parts is kept. The WATTS for the attempt are spent either way, and you can hold only a couple of guards at a time. Your guards and the bar toward the next one show on the forge and on your bike. During the Genesis beta, Genesis holders build and use guards first; everyone else follows soon.' },
         ],
       },
@@ -1358,7 +1358,7 @@ export const gameplaySections: GameplaySection[] = [
         slug: 'crews',
         title: 'Crews',
         content: [
-          { type: 'paragraph', text: 'Ride with 3 to 10 friends. When half the crew rides on a day, the crew flame stays lit and everyone in the crew gets extra energy. Ride toward a weekly distance goal together and open a crew chest. During the Genesis beta, Genesis holders found crews and anyone with an invite can join. On Discord, a linked crew member gets the Crew role and the crew tag in front of their name here; the captain gets the Captain role. Your crew sits beside your tokens at the top of Home, with the count of new chat messages.' },
+          { type: 'paragraph', text: 'Ride with 3 to 10 friends. When half the crew rides on a day, the crew flame stays lit and everyone in the crew gets extra energy. Ride toward a weekly distance goal together and open a crew chest. Anyone can found a crew, and anyone with an invite can join. On Discord, a linked crew member gets the Crew role and the crew tag in front of their name here; the captain gets the Captain role. Your crew sits beside your tokens at the top of Home, with the count of new chat messages.' },
           { type: 'heading', text: 'The Crew Flame' },
           { type: 'list', items: [
             'Each day (midnight to midnight UTC) the flame lights once half the crew has ridden. A ride counts for the day it started on, even if it ends after midnight. A very short hop does not count. Days in a row build the streak.',
