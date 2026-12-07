@@ -1350,7 +1350,7 @@ export const gameplaySections: GameplaySection[] = [
             'Switch the garage off in the Lounge at any time to get the classic Home back.',
           ]},
           { type: 'heading', text: 'Player Level' },
-          { type: 'paragraph', text: 'Your player level grows with the distance you have ridden in total, from level 1 to 21. Each new level makes something in your garage finer or adds a new object, and the garage shows you what changed. The first levels come quickly; the last ones take years of riding. Every rider sees their level under their picture on the Player tab, with a bar to the next one.' },
+          { type: 'paragraph', text: 'Your player level grows with the distance you have ridden in total, from level 1 to 21. Each new level makes something in your garage finer or adds a new object, and the garage shows you what changed. The first levels come quickly; the last ones take years of riding. Every rider sees their level under their picture on the Player tab, with a bar to the next one; tap it to see your XP and how far the next level is.' },
           { type: 'tip', text: 'The player level is cosmetic: it never changes what you earn, your odds or any price.' },
         ],
       },
