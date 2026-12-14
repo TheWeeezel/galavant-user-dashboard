@@ -1355,6 +1355,7 @@ export const gameplaySections: GameplaySection[] = [
             'The forge: pick a stack of three equal parts from the board hanging at the top and they drop onto the bench. Tap the bellows to pump the fire for better odds, then FORGE. The forge rules are the same as before.',
             'The yard is your crew\'s spot: your crew\'s emblem flies on the flag, and the fire pit burns once anybody in your crew has ridden today. Smoke rises from the pit when there are new messages in the crew chat: tap the pit to read them.',
             'The gate in the yard stands open: tap RIDE OUT to head out on your bike.',
+            'Next to the stand, the pump glows as high as your bike\'s durability and the neon heart above it lights up as far as its HP. Tap either to repair the bike or restore its HP.',
             'The window and the yard show the weather where you ride, and day, dusk and night follow the sun there: rain, snow, a sunset or a starry night.',
             'From level 5 the radio plays music of its own; the sound switch in the app turns it off.',
           ]},
