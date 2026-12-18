@@ -3,6 +3,53 @@
   "testflightUrl": "https://testflight.apple.com/join/8NJ7aZ3h",
   "versions": [
     {
+      "version": "0.0.36",
+      "date": "2026-12-16",
+      "title": "The Garage",
+      "changes": [
+        {
+          "type": "feature",
+          "text": "The garage is your new Home: your bike, the forge and the crew yard in one building, for every player with a bike"
+        },
+        {
+          "type": "feature",
+          "text": "Glass pump and neon heart in the garage show durability and HP; tap them to repair or restore"
+        },
+        {
+          "type": "feature",
+          "text": "Garage radio with chiptunes"
+        },
+        {
+          "type": "feature",
+          "text": "Player level under your profile picture, with a dialog that explains how it works"
+        },
+        {
+          "type": "feature",
+          "text": "Smoke over the yard's fire pit when the crew chat has unread messages; ride out through the yard gate"
+        },
+        {
+          "type": "feature",
+          "text": "Garage ON/OFF switch in Profile preferences"
+        },
+        {
+          "type": "improvement",
+          "text": "A running repair shows its percent and the time left"
+        },
+        {
+          "type": "improvement",
+          "text": "The crew chest buttons say \"Claim\""
+        },
+        {
+          "type": "fix",
+          "text": "On Android the start-up logo has the same size as the intro animation"
+        },
+        {
+          "type": "fix",
+          "text": "Walk First asks again when the phone's location is switched off"
+        }
+      ]
+    },
+    {
       "version": "0.0.35",
       "date": "2026-11-22",
       "title": "Crew Chat & A New Intro",
