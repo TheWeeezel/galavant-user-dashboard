@@ -1345,7 +1345,7 @@ export const gameplaySections: GameplaySection[] = [
         content: [
           { type: 'paragraph', text: 'The garage is a pixel workshop and your start screen once you have a bike.' },
           { type: 'list', items: [
-            'Every object leads somewhere: the window starts a ride, the shelf, the press and the bike board open your Collection, the calendar shows your daily missions, and the other objects lead to the shop, your wallet, the rankings, your crew, your player page, the forge, minting and your toolboxes. The first time you open the garage, a name plate shows what each object is.',
+            'Every object leads somewhere: the window shows the weather and what it does to your ride, RIDE under the bike starts one, the shelf, the press and the bike board open your Collection, the calendar shows your daily missions, and the other objects lead to the shop, your wallet, the rankings, your crew, your player page, the forge, minting and your toolboxes. The first time you open the garage, a name plate shows what each object is.',
             'Swipe the bike stand to pick a bike; RIDE starts it.',
             'Switch it off under Player › Preferences › GARAGE at any time to get the classic Home back.',
           ]},
